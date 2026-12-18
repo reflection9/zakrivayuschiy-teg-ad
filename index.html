@@ -2,8 +2,11 @@
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,199 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <a class="header__logo" href="#top" aria-label="На главную">&lt;/HTML&gt;</a>
+      <h1 class="header__title" id="top">закрывающий тег</h1>
+    </header>
+    <main class="content-width">
+      <div class="cards">
+        <article class="card">
+          <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+          <div class="card__picture">
+            <img class="card__image filter-sepia" src="./images/sunset.png" alt="Розовый закат над морем" loading="lazy" />
+            <span class="card__label" aria-hidden="true">&lt;начало&gt;</span>
+          </div>
+          <div class="card__content">
+            <p>Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
+            <p>Впереди много нового — начнём с первого шага.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+  <g class="heart">
+    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
+    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
+    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
+  </g>
+  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
+</svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Проект 1. «С чистого листа»</h2>
+          <div class="card__picture">
+            <img class="card__image filter-mono" src="./images/books.png" alt="Стопка книг" loading="lazy" />
+            <span class="card__label" aria-hidden="true">&lt;старт&gt;</span>
+          </div>
+          <div class="card__content">
+            <p>Начинать что-то новое — тяжело и страшно. Даже если это просто небольшой фрагмент кода или текст. Чистый лист может пугать, но любая большая работа начинается с первой строчки.</p>
+            <p>Необязательно знать всё сразу: важнее продолжать пробовать.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+  <g class="heart">
+    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
+    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
+    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
+  </g>
+  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
+</svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Проект 2. «Оно тебе надо»</h2>
+          <div class="card__picture">
+            <img class="card__image filter-bright" src="./images/ice-cream.png" alt="Яркое мороженое" loading="lazy" />
+            <span class="card__label" aria-hidden="true">&lt;интерес&gt;</span>
+          </div>
+          <div class="card__content">
+            <p>Иногда самые необычные идеи оказываются самыми интересными. В этом проекте нужно было внимательно работать с макетом и превращать замысел в работающую страницу.</p>
+            <p>Постепенно отдельные элементы складываются в целую историю.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+  <g class="heart">
+    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
+    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
+    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
+  </g>
+  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
+</svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Проект 3. «Надо сделать идеально»</h2>
+          <div class="card__picture">
+            <img class="card__image filter-contrast" src="./images/tape.png" alt="Аудиокассета" loading="lazy" />
+            <span class="card__label" aria-hidden="true">&lt;опыт&gt;</span>
+          </div>
+          <div class="card__content">
+            <p>Надо сделать идеально. На самом деле нет: важнее научиться замечать ошибки и находить способ их исправить.</p>
+            <p>Каждая попытка помогает понять задачу немного лучше.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+  <g class="heart">
+    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
+    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
+    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
+  </g>
+  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
+</svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Проект 4. «Посмотри в окно»</h2>
+          <div class="card__picture">
+            <img class="card__image filter-soft" src="./images/street.png" alt="Городская улица" loading="lazy" />
+            <span class="card__label" aria-hidden="true">&lt;взгляд&gt;</span>
+          </div>
+          <div class="card__content">
+            <p>В этой проектной работе предстояло написать стили для работающего приложения и сделать его интерфейс похожим на макет.</p>
+            <p>Новый взгляд на знакомые инструменты помогает двигаться дальше.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+  <g class="heart">
+    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
+    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
+    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
+  </g>
+  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
+</svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Проект 5. «Карты подскажут»</h2>
+          <div class="card__picture">
+            <img class="card__image filter-hue" src="./images/books.png" alt="Книги на столе" loading="lazy" />
+            <span class="card__label" aria-hidden="true">&lt;идея&gt;</span>
+          </div>
+          <div class="card__content">
+            <p>Творческие кризисы случаются у каждого. Когда решение не находится сразу, иногда полезно отвлечься и попробовать подойти к задаче с другой стороны.</p>
+            <p>Даже небольшая подсказка может привести к новой идее.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+  <g class="heart">
+    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
+    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
+    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
+  </g>
+  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
+</svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Проект 6. «Сложно сосредоточиться»</h2>
+          <div class="card__picture">
+            <img class="card__image filter-vivid" src="./images/sunset.png" alt="Закат и облака" loading="lazy" />
+            <span class="card__label" aria-hidden="true">&lt;фокус&gt;</span>
+          </div>
+          <div class="card__content">
+            <p>Что делать, когда не можешь делать ничего? В этом проекте мы изучали адаптивную вёрстку, цветовые темы и способы сохранять внимание.</p>
+            <p>Большую задачу проще решить, если разделить её на небольшие шаги.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+  <g class="heart">
+    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
+    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
+    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
+  </g>
+  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
+</svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">Финальный проект. «Закрывающий тег»</h2>
+          <div class="card__picture">
+            <img class="card__image " src="./images/tape.png" alt="Кассета с воспоминаниями" loading="lazy" />
+            <span class="card__label" aria-hidden="true">&lt;готово&gt;</span>
+          </div>
+          <div class="card__content">
+            <p>Это финальная проектная работа: повод оглянуться на пройденный путь и заметить, сколько нового уже удалось узнать.</p>
+            <p>Конец одного этапа — начало следующего.</p>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+  <g class="heart">
+    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
+    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
+    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
+  </g>
+  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
+</svg></button>
+              <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <button class="button save" type="button" onclick="document.getElementById('save-dialog').showModal()">
+        <svg class="button__icon" aria-hidden="true"><use href="./svg/icons.svg#floppy"></use></svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+      <dialog class="dialog" id="save-dialog" aria-labelledby="dialog-text">
+        <svg class="dialog__icon" aria-hidden="true"><use href="./svg/icons.svg#floppy"></use></svg>
+        <p class="dialog__text" id="dialog-text">Вставьте дискету, чтобы продолжить</p>
+        <form method="dialog"><button class="button dialog__close" type="submit"><span class="button__text">ОК</span></button></form>
+      </dialog>
+    </main>
     <script src="./scripts/like.js"></script>
   </body>
 </html>

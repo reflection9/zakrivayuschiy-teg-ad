@@ -1,1 +1,12 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --font-main: Inter, Arial, sans-serif;
+  --font-accent: PressStart2P, fantasy;
+  --weight-main: 400;
+  --weight-heading: 700;
+  --content-width: clamp(320px, 100%, 700px);
+  --color-ink: #000;
+  --color-paper: #fff;
+  --color-heart: #f00;
+  --label-outline: #fff;
+  --page-background: repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px), repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px), linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a);
+}
