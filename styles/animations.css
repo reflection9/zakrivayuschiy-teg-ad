@@ -4,9 +4,16 @@
 .like-icon .sparks { fill: var(--color-heart); opacity: 0; }
 .like-icon:hover .core { fill: var(--color-ink); transition-delay: 0s; }
 .like-icon:hover .main-body { fill: var(--color-ink); transition-delay: .05s; }
-.like-icon:active .core, .like-icon:active .main-body, .like-icon.is-liked .core, .like-icon.is-liked .main-body { fill: var(--color-heart); }
-.like-icon.is-liked .core { transition-delay: 0s; }
-.like-icon.is-liked .main-body { transition-delay: .05s; }
+.like-icon:active .core,
+.like-icon.is-liked .core {
+  fill: var(--color-heart);
+  transition-delay: 0s;
+}
+.like-icon:active .main-body,
+.like-icon.is-liked .main-body {
+  fill: var(--color-heart);
+  transition-delay: .05s;
+}
 .like-icon.is-liked .contour { fill: var(--color-heart); transition: fill .3s linear .06s; }
 .like-icon.is-liked .heart { transform-origin: center; animation: heart-beat .3s ease-in .1s; }
 .like-icon.is-liked .sparks { animation: sparks-flash .3s ease-in .3s; }
