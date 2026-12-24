@@ -23,21 +23,23 @@
         <article class="card">
           <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
           <div class="card__picture">
-            <img class="card__image filter-sepia" src="./images/sunset.png" alt="Розовый закат над морем" loading="lazy" />
+            <img class="card__image filter-sepia" src="./images/sunset.png" alt="Розовый закат над морем" fetchpriority="high" />
             <span class="card__label" aria-hidden="true">&lt;начало&gt;</span>
           </div>
           <div class="card__content">
             <p>Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
-            <p>Впереди много нового — начнём с первого шага.</p>
+            <p>Больше всего меня зацепил момент, когда я поменял одну строку в редакторе и тут же увидел результат в браузере.</p>
             <div class="card__actions">
-              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
-  <g class="heart">
-    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
-    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
-    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
-  </g>
-  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
-</svg></button>
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся">
+                <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                  <g class="heart">
+                    <path class="contour" fill="var(--color-ink)" fill-rule="evenodd" d="M9 6H18V9H21V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H9ZM9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9Z" />
+                    <path class="main-body" fill="transparent" fill-rule="evenodd" d="M9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9ZM12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                    <path class="core" fill="transparent" d="M12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                  </g>
+                  <path class="sparks" fill="var(--color-heart)" d="M18 0h3v3h-3zM3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z" />
+                </svg>
+              </button>
               <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
             </div>
           </div>
@@ -50,16 +52,18 @@
           </div>
           <div class="card__content">
             <p>Начинать что-то новое — тяжело и страшно. Даже если это просто небольшой фрагмент кода или текст. Чистый лист может пугать, но любая большая работа начинается с первой строчки.</p>
-            <p>Необязательно знать всё сразу: важнее продолжать пробовать.</p>
+            <p>Мне было проще начать с заголовков и абзацев. Когда на странице появился весь текст, стало понятно, где нужны секции и списки.</p>
             <div class="card__actions">
-              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
-  <g class="heart">
-    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
-    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
-    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
-  </g>
-  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
-</svg></button>
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся">
+                <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                  <g class="heart">
+                    <path class="contour" fill="var(--color-ink)" fill-rule="evenodd" d="M9 6H18V9H21V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H9ZM9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9Z" />
+                    <path class="main-body" fill="transparent" fill-rule="evenodd" d="M9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9ZM12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                    <path class="core" fill="transparent" d="M12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                  </g>
+                  <path class="sparks" fill="var(--color-heart)" d="M18 0h3v3h-3zM3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z" />
+                </svg>
+              </button>
               <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
             </div>
           </div>
@@ -72,16 +76,18 @@
           </div>
           <div class="card__content">
             <p>Иногда самые необычные идеи оказываются самыми интересными. В этом проекте нужно было внимательно работать с макетом и превращать замысел в работающую страницу.</p>
-            <p>Постепенно отдельные элементы складываются в целую историю.</p>
+            <p>На обложке я впервые всерьёз задумался о пробелах между буквами. Слова те же, а стоит поменять расстояние между ними — и заголовок выглядит совсем иначе.</p>
             <div class="card__actions">
-              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
-  <g class="heart">
-    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
-    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
-    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
-  </g>
-  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
-</svg></button>
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся">
+                <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                  <g class="heart">
+                    <path class="contour" fill="var(--color-ink)" fill-rule="evenodd" d="M9 6H18V9H21V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H9ZM9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9Z" />
+                    <path class="main-body" fill="transparent" fill-rule="evenodd" d="M9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9ZM12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                    <path class="core" fill="transparent" d="M12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                  </g>
+                  <path class="sparks" fill="var(--color-heart)" d="M18 0h3v3h-3zM3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z" />
+                </svg>
+              </button>
               <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
             </div>
           </div>
@@ -94,16 +100,18 @@
           </div>
           <div class="card__content">
             <p>Надо сделать идеально. На самом деле нет: важнее научиться замечать ошибки и находить способ их исправить.</p>
-            <p>Каждая попытка помогает понять задачу немного лучше.</p>
+            <p>Мне хотелось сразу подогнать видео под экран. Оказалось, достаточно задать ему размеры и разобраться, что именно обрезает object-fit: cover.</p>
             <div class="card__actions">
-              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
-  <g class="heart">
-    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
-    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
-    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
-  </g>
-  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
-</svg></button>
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся">
+                <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                  <g class="heart">
+                    <path class="contour" fill="var(--color-ink)" fill-rule="evenodd" d="M9 6H18V9H21V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H9ZM9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9Z" />
+                    <path class="main-body" fill="transparent" fill-rule="evenodd" d="M9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9ZM12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                    <path class="core" fill="transparent" d="M12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                  </g>
+                  <path class="sparks" fill="var(--color-heart)" d="M18 0h3v3h-3zM3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z" />
+                </svg>
+              </button>
               <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
             </div>
           </div>
@@ -116,16 +124,18 @@
           </div>
           <div class="card__content">
             <p>В этой проектной работе предстояло написать стили для работающего приложения и сделать его интерфейс похожим на макет.</p>
-            <p>Новый взгляд на знакомые инструменты помогает двигаться дальше.</p>
+            <p>Здесь мне пригодилась привычка ходить по странице клавишей Tab. Так сразу видно, где у кнопки пропал фокус и в какой момент теряешься в форме.</p>
             <div class="card__actions">
-              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
-  <g class="heart">
-    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
-    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
-    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
-  </g>
-  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
-</svg></button>
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся">
+                <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                  <g class="heart">
+                    <path class="contour" fill="var(--color-ink)" fill-rule="evenodd" d="M9 6H18V9H21V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H9ZM9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9Z" />
+                    <path class="main-body" fill="transparent" fill-rule="evenodd" d="M9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9ZM12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                    <path class="core" fill="transparent" d="M12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                  </g>
+                  <path class="sparks" fill="var(--color-heart)" d="M18 0h3v3h-3zM3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z" />
+                </svg>
+              </button>
               <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
             </div>
           </div>
@@ -133,21 +143,23 @@
         <article class="card">
           <h2 class="card__title">Проект 5. «Карты подскажут»</h2>
           <div class="card__picture">
-            <img class="card__image filter-hue" src="./images/books.png" alt="Книги на столе" loading="lazy" />
+            <img class="card__image filter-hue" src="./images/map.svg" alt="Пиксельная карта с маршрутом до флажка" loading="lazy" />
             <span class="card__label" aria-hidden="true">&lt;идея&gt;</span>
           </div>
           <div class="card__content">
             <p>Творческие кризисы случаются у каждого. Когда решение не находится сразу, иногда полезно отвлечься и попробовать подойти к задаче с другой стороны.</p>
-            <p>Даже небольшая подсказка может привести к новой идее.</p>
+            <p>Больше всего мне понравилось переключать тему. Меняешь несколько переменных, и привычная страница приобретает совсем другое настроение.</p>
             <div class="card__actions">
-              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
-  <g class="heart">
-    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
-    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
-    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
-  </g>
-  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
-</svg></button>
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся">
+                <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                  <g class="heart">
+                    <path class="contour" fill="var(--color-ink)" fill-rule="evenodd" d="M9 6H18V9H21V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H9ZM9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9Z" />
+                    <path class="main-body" fill="transparent" fill-rule="evenodd" d="M9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9ZM12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                    <path class="core" fill="transparent" d="M12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                  </g>
+                  <path class="sparks" fill="var(--color-heart)" d="M18 0h3v3h-3zM3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z" />
+                </svg>
+              </button>
               <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
             </div>
           </div>
@@ -155,21 +167,23 @@
         <article class="card">
           <h2 class="card__title">Проект 6. «Сложно сосредоточиться»</h2>
           <div class="card__picture">
-            <img class="card__image filter-vivid" src="./images/sunset.png" alt="Закат и облака" loading="lazy" />
+            <img class="card__image filter-vivid" src="./images/moon.svg" alt="Месяц над ночными горами" loading="lazy" />
             <span class="card__label" aria-hidden="true">&lt;фокус&gt;</span>
           </div>
           <div class="card__content">
             <p>Что делать, когда не можешь делать ничего? В этом проекте мы изучали адаптивную вёрстку, цветовые темы и способы сохранять внимание.</p>
-            <p>Большую задачу проще решить, если разделить её на небольшие шаги.</p>
+            <p>Теперь я проверяю ещё и ширину между телефоном и ноутбуком. Как раз там заголовок может внезапно занять лишнюю строку.</p>
             <div class="card__actions">
-              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
-  <g class="heart">
-    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
-    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
-    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
-  </g>
-  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
-</svg></button>
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся">
+                <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                  <g class="heart">
+                    <path class="contour" fill="var(--color-ink)" fill-rule="evenodd" d="M9 6H18V9H21V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H9ZM9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9Z" />
+                    <path class="main-body" fill="transparent" fill-rule="evenodd" d="M9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9ZM12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                    <path class="core" fill="transparent" d="M12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                  </g>
+                  <path class="sparks" fill="var(--color-heart)" d="M18 0h3v3h-3zM3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z" />
+                </svg>
+              </button>
               <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
             </div>
           </div>
@@ -177,21 +191,23 @@
         <article class="card">
           <h2 class="card__title">Финальный проект. «Закрывающий тег»</h2>
           <div class="card__picture">
-            <img class="card__image " src="./images/tape.png" alt="Кассета с воспоминаниями" loading="lazy" />
+            <img class="card__image filter-memory" src="./images/save.svg" alt="Пиксельная дискета с сердцем" loading="lazy" />
             <span class="card__label" aria-hidden="true">&lt;готово&gt;</span>
           </div>
           <div class="card__content">
             <p>Это финальная проектная работа: повод оглянуться на пройденный путь и заметить, сколько нового уже удалось узнать.</p>
-            <p>Конец одного этапа — начало следующего.</p>
+            <p>Раньше я бы вставил сердечко одной картинкой. Теперь смотрю на него и вижу четыре слоя. Больше всего мне нравится короткая вспышка искр после клика.</p>
             <div class="card__actions">
-              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся"><svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
-  <g class="heart">
-    <path class="contour" d="M7 3h7v3h3v3h5V6h3V3h7v3h3v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-3H4v-3H1V9h3V6h3z"/>
-    <path class="main-body" d="M7 6h7v3h3v3h5V9h3V6h7v3h3v9h-3v6h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H7v-6H4V9h3z"/>
-    <path class="core" d="M10 9h4v3h3v3h5v-3h3V9h4v3h3v6h-3v6h-3v3h-3v3h-6v-3h-3v-3h-3v-6H7v-6h3z"/>
-  </g>
-  <path class="sparks" d="M18 0h3v3h-3zM0 3h3v3H0zm36 0h3v3h-3zM0 23h3v3H0zm36 0h3v3h-3zM3 30h3v3H3zm30 0h3v3h-3z"/>
-</svg></button>
+              <button class="card__icon-button" type="button" aria-label="Отметить карточку как понравившуюся">
+                <svg class="like-icon" viewBox="0 0 39 36" aria-hidden="true">
+                  <g class="heart">
+                    <path class="contour" fill="var(--color-ink)" fill-rule="evenodd" d="M9 6H18V9H21V6H30V9H33V18H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V18H6V9H9ZM9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9Z" />
+                    <path class="main-body" fill="transparent" fill-rule="evenodd" d="M9 9H18V12H21V9H30V18H27V21H24V24H21V27H18V24H15V21H12V18H9ZM12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                    <path class="core" fill="transparent" d="M12 12H18V15H21V12H27V18H24V21H21V24H18V21H15V18H12Z" />
+                  </g>
+                  <path class="sparks" fill="var(--color-heart)" d="M18 0h3v3h-3zM3 3h3v3H3zM33 3h3v3h-3zM0 15h3v3H0zM36 15h3v3h-3zM6 27h3v3H6zM30 27h3v3h-3zM18 33h3v3h-3z" />
+                </svg>
+              </button>
               <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
             </div>
           </div>
